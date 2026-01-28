@@ -30,8 +30,7 @@ def expression_evaluator(expression):
     \t The result of operation
     """
     
-    #The expression which is accepted as a string is to be stored in a list, where operators such as 
-    #sin,cos etc need to be extracted and stored as a single list item
+    #Replacing substrings sin, cos etc in the expression string with a single symbol from the map.
     special_op_list = ['sin','cos','tan','log','sqrt']
     for each in special_op_list:
         #Replacing the operator in the expression with a special internal character
@@ -45,3 +44,4 @@ def expression_evaluator(expression):
     
 
    
+
